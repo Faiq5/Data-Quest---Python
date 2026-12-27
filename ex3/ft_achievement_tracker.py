@@ -7,12 +7,12 @@ ACHIEVEMENTS = ["Adaptive Expert", "Craft Master", "Big Guy",
                 "Treasure of the World", "Path Finder", "GOAT"]
 
 
-def gen_player_achievements():
+def gen_player_achievements() -> set[str]:
     count = random.randint(6, 9)
     return set(random.sample(ACHIEVEMENTS, count))
 
 
-def main():
+def main() -> None:
     print("=== Welcome to the Achievement Tracker ===\n")
     players = {
         name: gen_player_achievements()
