@@ -14,7 +14,7 @@ def command_quest() -> None:
             print(f"Argument {i}: {arg}")
             i += 1
 
-    print(f"Total arguments: {len(sys.argv)}")
+    print(f"Total arguments are: {len(sys.argv)}")
 
 
 if __name__ == "__main__":
